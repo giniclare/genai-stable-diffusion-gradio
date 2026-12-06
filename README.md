@@ -80,6 +80,7 @@ demo = gr.Interface(fn=generate,
 demo.launch(share=True, server_port=int(os.environ['PORT1']))
 ```
 ### OUTPUT:
-![i](image.png)
+<img width="993" height="563" alt="image" src="https://github.com/user-attachments/assets/50e3824d-f59a-4722-86ad-1941aead1bf3" />
+
 ### RESULT:
 The prototype successfully demonstrates text-to-image generation using Stable Diffusion, providing an interactive and user-friendly interface. Users can modify parameters to influence the output quality and style.
